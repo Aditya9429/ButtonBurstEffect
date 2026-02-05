@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f7f7fc;
+    font-family: 'Poppins', sans-serif;
+}
+
+.card {
+    width: 400px;
+    height: 220px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn {
+    padding: 16px 40px;
+    font-size: 22px;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(45deg, #a755dd, #5f26a4);
+    cursor: pointer;
+    position: relative;
+}
+
+
+.bubble {
+    position: fixed;
+    width: 10px;
+    height: 10px;
+    background: #c084ff;
+    border-radius: 50%;
+    pointer-events: none;
+    animation: burst 0.9s linear forwards;
+}
+
+@keyframes burst {
+    to {
+        transform: translate(var(--x), var(--y)) scale(0.2);
+        opacity: 0;
+    }
+}
